@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slasher Legends Book stories</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #120000;
+      color: #fff;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin: 20px 0;
+      color: #ff1a1a;
+      text-shadow: 2px 2px #660000;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 30px auto;
+      max-width: 1200px;
+    }
+
+    .card {
+      background: #330000;
+      border: 2px solid #660000;
+      border-radius: 15px;
+      width: 300px;
+      margin: 15px;
+      padding: 20px;
+      box-shadow: 0 0 25px #990000;
+      text-align: left;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card h3 {
+      color: #ff1a1a;
+      margin: 15px 0 10px 0;
+      font-size: 24px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 15px;
+    }
+
+    button {
+      background: black;
+      color: #fff;
+      border: 1px solid #ff1a1a;
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 14px;
+    }
+
+    button:hover {
+      background: #ff1a1a;
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 14px;
+      color: #999;
+    }
+
+    @media screen and (max-width: 768px){
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Slasher Legends Stories</h1>
+  <p>Dive into the chilling full stories of horror’s most iconic slashers.</p>
+
+  <div class="container">
+
+    <!-- Michael Myers -->
+    <div class="card">
+      <h3>Michael Myers</h3>
+      <p id="myers-text">Michael Myers, born in Haddonfield, Illinois, committed his first murder at age six when he killed his sister on Halloween night. His motives remain a mystery, making him a terrifying figure in horror history. After years in a psychiatric hospital, he escapes multiple times, leaving a trail of victims. Myers is known for his superhuman endurance, silent stalking, and emotionless mask that strikes fear into all who see him. His relentless pursuit of victims, often ignoring bullets or injuries, makes him one of the most iconic horror legends in cinema history.</p>
+      <div class="buttons">
+        <button onclick="prevText('myers')">Previous</button>
+        <button onclick="nextText('myers')">Next</button>
+      </div>
+    </div>
+
+    <!-- Jason Voorhees -->
+    <div class="card">
+      <h3>Jason Voorhees</h3>
+      <p id="jason-text">Jason Voorhees was a young boy who drowned at Camp Crystal Lake due to the negligence of the camp staff. His mother, Pamela Voorhees, became a killer to avenge him, but Jason eventually rose from the water himself, becoming an unstoppable force. He wears a hockey mask and wields a machete, haunting the campgrounds for anyone who dares enter. Over the years, he has survived countless attacks, displaying near-immortality and superhuman strength. Jason’s story is one of vengeance, horror, and relentless pursuit of those who cross his path.</p>
+      <div class="buttons">
+        <button onclick="prevText('jason')">Previous</button>
+        <button onclick="nextText('jason')">Next</button>
+      </div>
+    </div>
+
+    <!-- Ghostface -->
+    <div class="card">
+      <h3>Ghostface</h3>
+      <p id="ghostface-text">Ghostface is a persona assumed by multiple killers across the Scream franchise. Unlike other slashers, Ghostface is usually a normal person driven by personal motives, whether revenge, fame, or obsession. The killer uses phone calls to terrorize victims before striking with a hunting knife. Each iteration of Ghostface brings psychological terror, blending intelligence, planning, and disguise to create suspense. The unpredictability of who is behind the mask makes Ghostface a unique and chilling figure in horror history.</p>
+      <div class="buttons">
+        <button onclick="prevText('ghostface')">Previous</button>
+        <button onclick="nextText('ghostface')">Next</button>
+      </div>
+    </div>
+
+    <!-- Freddy Krueger -->
+    <div class="card">
+      <h3>Freddy Krueger</h3>
+      <p id="freddy-text">Freddy Krueger was a serial killer who targeted children in life, but after being burned alive by the parents of his victims, he returned as a dream demon. He haunts the dreams of teenagers, attacking them in their subconscious where he is nearly invincible. Freddy’s clawed glove becomes a deadly weapon, and he feeds on the fear of his victims. His sadistic humor, twisted mind games, and supernatural abilities make him a nightmare come to life. His story combines revenge, terror, and psychological horror in the dream world.</p>
+      <div class="buttons">
+        <button onclick="prevText('freddy')">Previous</button>
+        <button onclick="nextText('freddy')">Next</button>
+      </div>
+    </div>
+
+    <!-- Leatherface -->
+    <div class="card">
+      <h3>Leatherface</h3>
+      <p id="leather-text">Leatherface, a member of a cannibalistic family in rural Texas, wears the faces of his victims as masks. He wields a chainsaw and other brutal tools, and his violent actions are often directed by his family. Despite his size, he moves unpredictably and with frightening speed. Leatherface’s story is one of horror, madness, and brutality, representing the terrifying extremes of human depravity. His legacy in horror cinema is iconic, showing the terrifying potential of raw, unstoppable force.</p>
+      <div class="buttons">
+        <button onclick="prevText('leather')">Previous</button>
+        <button onclick="nextText('leather')">Next</button>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>© 2025 Slasher Legends | Designed by Inductivo johnmatthew</footer>
+
+  <script>
+    // Long stories split into multiple sections for Next/Previous
+    const data = {
+      myers: [
+        "Michael Myers, born in Haddonfield, Illinois, committed his first murder at age six when he killed his sister on Halloween night. His motives remain a mystery, making him a terrifying figure in horror history.",
+        "After years in a psychiatric hospital, he escapes multiple times, leaving a trail of victims. Myers is known for his superhuman endurance, silent stalking, and emotionless mask that strikes fear into all who see him.",
+        "His relentless pursuit of victims, often ignoring bullets or injuries, makes him one of the most iconic horror legends in cinema history."
+      ],
+      jason: [
+        "Jason Voorhees was a young boy who drowned at Camp Crystal Lake due to the negligence of the camp staff. His mother, Pamela Voorhees, became a killer to avenge him.",
+        "Jason eventually rose from the water himself, becoming an unstoppable force. He wears a hockey mask and wields a machete, haunting the campgrounds for anyone who dares enter.",
+        "Over the years, he has survived countless attacks, displaying near-immortality and superhuman strength. Jason’s story is one of vengeance, horror, and relentless pursuit of those who cross his path."
+      ],
+      ghostface: [
+        "Ghostface is a persona assumed by multiple killers across the Scream franchise. Unlike other slashers, Ghostface is usually a normal person driven by personal motives, whether revenge, fame, or obsession.",
+        "The killer uses phone calls to terrorize victims before striking with a hunting knife. Each iteration of Ghostface brings psychological terror, blending intelligence, planning, and disguise.",
+        "The unpredictability of who is behind the mask makes Ghostface a unique and chilling figure in horror history."
+      ],
+      freddy: [
+        "Freddy Krueger was a serial killer who targeted children in life, but after being burned alive by the parents of his victims, he returned as a dream demon.",
+        "He haunts the dreams of teenagers, attacking them in their subconscious where he is nearly invincible. Freddy’s clawed glove becomes a deadly weapon, and he feeds on the fear of his victims.",
+        "His sadistic humor, twisted mind games, and supernatural abilities make him a nightmare come to life. His story combines revenge, terror, and psychological horror in the dream world."
+      ],
+      leather: [
+        "Leatherface, a member of a cannibalistic family in rural Texas, wears the faces of his victims as masks.",
+        "He wields a chainsaw and other brutal tools, and his violent actions are often directed by his family. Despite his size, he moves unpredictably and with frightening speed.",
+        "Leatherface’s story is one of horror, madness, and brutality, representing the terrifying extremes of human depravity. His legacy in horror cinema is iconic."
+      ]
+    };
+
+    const index = { myers:0, jason:0, ghostface:0, freddy:0, leather:0 };
+
+    function nextText(name){
+      index[name] = (index[name]+1) % data[name].length;
+      document.getElementById(name+'-text').innerText = data[name][index[name]];
+    }
+
+    function prevText(name){
+      index[name] = (index[name]-1 + data[name].length) % data[name].length;
+      document.getElementById(name+'-text').innerText = data[name][index[name]];
+    }
+  </script>
+
+</body>
+</html>
